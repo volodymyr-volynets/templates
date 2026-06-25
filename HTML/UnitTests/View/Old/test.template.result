@@ -1,0 +1,692 @@
+<h1>Test template</h1>
+
+<table border="1">
+    <tr>
+        <th>#</th>
+        <th>Name</th>
+        <th>Operator</th>
+        <th>Status</th>
+        <th>Output</th>
+    </tr>
+    <tr>
+        <td>1.</td>
+        <td>Simple if</td>
+        <td>if</td>
+        <td>
+                OK
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>2.</td>
+        <td>Simple if-elseif</td>
+        <td>if-elseif</td>
+        <td>
+                OK
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>3.</td>
+        <td>Simple if-else</td>
+        <td>if-else</td>
+        <td>
+                OK
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>4.</td>
+        <td>Variables raw</td>
+        <td>raw</td>
+        <td>
+                OK
+        </td>
+        <td>Numbers Framework</td>
+    </tr>
+    <tr>
+        <td>5.</td>
+        <td>Variables escape</td>
+        <td>escape</td>
+        <td>
+                OK
+        </td>
+        <td>&quot;Numbers Framework&quot;</td>
+    </tr>
+    <tr>
+        <td>6.</td>
+        <td>Variables json</td>
+        <td>json</td>
+        <td>
+                OK
+        </td>
+        <td>var json = {"key":"Numbers","values":"Framework"};</td>
+    </tr>
+    <tr>
+        <td>7.</td>
+        <td>Isset</td>
+        <td>isset</td>
+        <td>
+                OK
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>8.</td>
+        <td>Isset else</td>
+        <td>isset-else</td>
+        <td>
+                OK
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>9.</td>
+        <td>Not isset</td>
+        <td>!isset</td>
+        <td>
+                OK
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>10.</td>
+        <td>Not isset else</td>
+        <td>!isset-else</td>
+        <td>
+                OK
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>11.</td>
+        <td>PHP code</td>
+        <td>php</td>
+        <td>
+            OK
+        </td>
+        <td>PHP code</td>
+    </tr>
+    <tr>
+        <td>12.</td>
+        <td>Empty</td>
+        <td>empty</td>
+        <td>
+                OK
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>13.</td>
+        <td>Empty else</td>
+        <td>empty-else</td>
+        <td>
+                OK
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>14.</td>
+        <td>Not empty</td>
+        <td>!empty</td>
+        <td>
+                OK
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>15.</td>
+        <td>Not empty else</td>
+        <td>!empty-else</td>
+        <td>
+                OK
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>16.</td>
+        <td>Section yield full</td>
+        <td>section-yield-full</td>
+        <td>
+                OK
+                    <br/>
+                    Skip yield
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>17.</td>
+        <td>Section yield short</td>
+        <td>section-yield-short</td>
+        <td>
+                OK
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>18.</td>
+        <td>Unless</td>
+        <td>unless</td>
+        <td>
+                OK
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>19.</td>
+        <td>Unless else</td>
+        <td>unless-else</td>
+        <td>
+                OK
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>20.</td>
+        <td>Use</td>
+        <td>use</td>
+        <td>
+            OK
+        </td>
+        <td>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>21.</td>
+        <td>Foreach</td>
+        <td>foreach</td>
+        <td>
+            OK
+        </td>
+        <td>
+                one
+                    , 
+                two
+                    , 
+                three
+
+        </td>
+    </tr>
+    <tr>
+        <td>22.</td>
+        <td>Compact</td>
+        <td>compact</td>
+        <td>
+<div><div>OK</div></div>
+        </td>
+        <td>
+<div><div id="content"><div class="left">Welcome to our site!</div><div class="right">Numbers Framework team!</div></div><div id="test"><div.test1>Test 1</div.test1><div.test2>Test 2</div.test2></div></div>
+        </td>
+    </tr>
+    <tr>
+        <td>23.</td>
+        <td>Namespace</td>
+        <td>namespace</td>
+        <td>
+                OK
+        </td>
+        <td>
+            {"Template::Hello::\/Numbers\/Templates\/HTML\/UnitTests\/View\/test.template.php":{"namespace":"Template","alias":"Hello","filename":"\/Numbers\/Templates\/HTML\/UnitTests\/View\/test.template.php"}}
+        </td>
+    </tr>
+    <tr>
+        <td>24.</td>
+        <td>Configuration</td>
+        <td>include ini</td>
+        <td>
+                OK
+        </td>
+        <td>
+            Conf ini raw: red
+            <br/>
+            Conf ini escape: red
+            <br/>
+            Conf config: default
+            <br/>
+            Conf json: {"name":"default","available":["default","blank"]}
+        </td>
+    </tr>
+    <tr>
+        <td>25.</td>
+        <td>As Is Variable</td>
+        <td>asis</td>
+        <td>
+            OK
+        </td>
+        <td>
+            <%  asis ini://configuration.Numbers.Frontend.Template.test.text_color  %>
+        </td>
+    </tr>
+    <tr>
+        <td>26.</td>
+        <td>SQL</td>
+        <td>sql</td>
+        <td>
+                OK
+        </td>
+        <td>
+            <pre>
+SELECT
+	*
+FROM public.um_users
+WHERE um_user_tenant_id = 2
+	AND um_user_id = 1
+
+UNION ALL
+
+SELECT
+	*
+FROM public.um_users
+WHERE um_user_tenant_id = 2
+	AND um_user_id != 1
+            </pre>
+        </td>
+    </tr>
+    <tr>
+        <td>27.</td>
+        <td>Exists</td>
+        <td>exists</td>
+        <td>
+                OK
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>28.</td>
+        <td>Not exists</td>
+        <td>!exists</td>
+        <td>
+                OK
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>29.</td>
+        <td>Render components</td>
+        <td>query and then render</td>
+        <td>
+                OK
+        </td>
+        <td>
+<div>
+	<div>User #: 24</div>
+	<div>User Name: Numbers Soft</div>
+</div>
+
+<div>
+	<div>User #: 1</div>
+	<div>User Name: Volodymyr Volynets</div>
+</div>
+
+<div>
+	<div>User #: 43</div>
+	<div>User Name: Mr. Volodymyr Volynets</div>
+</div>
+
+<div>
+	<div>User #: 44</div>
+	<div>User Name: Mr. Volodymyr Volynets 2</div>
+</div>
+
+
+        </td>
+    </tr>
+    <tr>
+        <td>29.</td>
+        <td>Tripple loop</td>
+        <td>foreach-3-times</td>
+        <td>
+            OK
+        </td>
+        <td>
+                        a-1-a
+                        <br/>
+                        a-1-b
+                        <br/>
+                        a-1-c
+                        <br/>
+
+                        a-2-a
+                        <br/>
+                        a-2-b
+                        <br/>
+                        a-2-c
+                        <br/>
+
+                        a-3-a
+                        <br/>
+                        a-3-b
+                        <br/>
+                        a-3-c
+                        <br/>
+
+
+                        b-1-a
+                        <br/>
+                        b-1-b
+                        <br/>
+                        b-1-c
+                        <br/>
+
+                        b-2-a
+                        <br/>
+                        b-2-b
+                        <br/>
+                        b-2-c
+                        <br/>
+
+                        b-3-a
+                        <br/>
+                        b-3-b
+                        <br/>
+                        b-3-c
+                        <br/>
+
+
+                        c-1-a
+                        <br/>
+                        c-1-b
+                        <br/>
+                        c-1-c
+                        <br/>
+
+                        c-2-a
+                        <br/>
+                        c-2-b
+                        <br/>
+                        c-2-c
+                        <br/>
+
+                        c-3-a
+                        <br/>
+                        c-3-b
+                        <br/>
+                        c-3-c
+                        <br/>
+
+
+
+        </td>
+    </tr>
+    <tr>
+        <td>30.</td>
+        <td>Tripple ifs</td>
+        <td>if-3-times</td>
+        <td>
+                        OK
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>31.</td>
+        <td>Sandbox</td>
+        <td>sandbox</td>
+        <td>
+            OK
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>32.</td>
+        <td>Comments</td>
+        <td>commeents</td>
+        <td>
+            
+            OK
+        </td>
+        <td>
+            
+        </td>
+    </tr>
+    <tr>
+        <td>33.</td>
+        <td>Key variables</td>
+        <td>key://</td>
+        <td>
+            OK
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>34.</td>
+        <td>Loop no rows</td>
+        <td>loop-no-rows</td>
+        <td>
+                OK
+
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>35.</td>
+        <td>Loop with break</td>
+        <td>loop-break</td>
+        <td>
+                OK
+                OK
+                OK
+
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>36.</td>
+        <td>Indent</td>
+        <td>indent</td>
+        <td>
+            			
+            OK
+        </td>
+        <td>
+            '			'
+            Indent with quote
+        </td>
+    </tr>
+    <tr>
+        <td>37.</td>
+        <td>Directives</td>
+        <td>i18n</td>
+        <td>
+            OK
+        </td>
+        <td>
+            'Quoted'
+        </td>
+    </tr>
+    <tr>
+        <td>38.</td>
+        <td>Url encode</td>
+        <td>urlencode</td>
+        <td>
+            OK
+        </td>
+        <td>
+            'https%3A%2F%2Fwww.numberssoft.com%29'
+        </td>
+    </tr>
+    <tr>
+        <td>39.</td>
+        <td>User is authorized</td>
+        <td>user_is_authorized</td>
+        <td>
+                OK
+                Fail
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>40.</td>
+        <td>User is not authorized</td>
+        <td>!user_is_authorized</td>
+        <td>
+                OK
+                Fail
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>41.</td>
+        <td>User is visitor</td>
+        <td>user_is_visitor</td>
+        <td>
+                OK
+                Fail
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>42.</td>
+        <td>User is not visitor</td>
+        <td>!user_is_visitor</td>
+        <td>
+                Fail
+                OK
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>43.</td>
+        <td>User id</td>
+        <td>user_id</td>
+        <td>
+                OK
+                Fail
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>44.</td>
+        <td>User not id</td>
+        <td>!user_id</td>
+        <td>
+                OK
+                Fail
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>44.</td>
+        <td>User name</td>
+        <td>user_name</td>
+        <td>
+                OK
+                Fail
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>44.</td>
+        <td>User not name</td>
+        <td>!user_name</td>
+        <td>
+                OK
+                Fail
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>45.</td>
+        <td>User role</td>
+        <td>user_role</td>
+        <td>
+                OK
+                Fail
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>46.</td>
+        <td>User not role</td>
+        <td>!user_role</td>
+        <td>
+                OK
+                Fail
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>47.</td>
+        <td>User team</td>
+        <td>user_team</td>
+        <td>
+                OK
+                Fail
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>48.</td>
+        <td>User not team</td>
+        <td>!user_team</td>
+        <td>
+                OK
+                Fail
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>49.</td>
+        <td>User group</td>
+        <td>user_group</td>
+        <td>
+                OK
+                Fail
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+    <tr>
+        <td>49.</td>
+        <td>User not group</td>
+        <td>!user_group</td>
+        <td>
+                OK
+                Fail
+        </td>
+        <td>
+            &nbsp;
+        </td>
+    </tr>
+</table>

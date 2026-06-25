@@ -1,0 +1,1 @@
+						<div class="breadcrumbs"><% raw $__layout_breadcrumbs %></div>

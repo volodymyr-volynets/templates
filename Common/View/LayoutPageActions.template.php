@@ -1,0 +1,1 @@
+						<div class="actions"><% raw $__layout_actions %></div>

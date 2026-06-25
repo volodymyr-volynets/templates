@@ -1,0 +1,1 @@
+						<div class="title"><h3 class="page_title"><% raw $__layout_title %></h3></div>

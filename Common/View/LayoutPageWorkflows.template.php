@@ -1,0 +1,1 @@
+						<div class="workflows"><% raw $__layout_workflows %></div>

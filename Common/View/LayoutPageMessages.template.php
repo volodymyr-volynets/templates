@@ -1,0 +1,1 @@
+						<div class="messages"><% raw $__layout_messages %></div>
