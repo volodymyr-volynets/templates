@@ -293,7 +293,11 @@ class Base extends Constants
             self::$__directives = [];
             $directive_files = File::iterate(__DIR__ . '/../Directives');
             foreach ($directive_files as $v) {
-                $class_name = explode('/Numbers/Templates/HTML/../Directives', $v)[1];
+                if (strpos($v, '/Numbers/Templates/') !== false) {
+                    $class_name = explode('/Numbers/Templates/HTML/../Directives', $v)[1];
+                } else {
+                    $class_name = explode('/numbers/templates/HTML/../Directives', $v)[1];
+                }
                 $class_name = str_replace('/', '\\', $class_name);
                 $class_name = '\Numbers\Templates\Directives' . str_replace('.php', '', $class_name);
                 $directives = constant("$class_name::DIRECTIVES") ?? [];

@@ -78,6 +78,11 @@ class CommonTemplate
         $options['__layout_document_title'] = \Layout::renderDocumentTitle();
         $result = \Template::renderStatic('php', '/Numbers/Templates/Common/View/LayoutDocumentTitle.template.php', $options);
         \Template::setLayoutYield('[numbers: document title]', $result, true);
+        // other head fields if set
+        $extra_head = \Layout::renderHead();
+        if ($extra_head != '') {
+            \Template::setLayoutYield('[numbers: document head]', $extra_head, true);
+        }
     }
 
     /**

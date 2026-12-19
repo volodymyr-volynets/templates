@@ -1,4 +1,4 @@
-import Title from '/../../libraries/private/Numbers/Templates/ViteReact/View/Template/Title.template.react.tsx';
+import Title from '/../../libraries/vendor/numbers/templates/ViteReact/View/Template/Title.template.react.tsx';
 import { NFTemplateLoadProps, NFTemplateLoadLoaded, NFTemplateMountComponent } from '/src/Numbers/NFTemplateLoader.tsx';
 
 // special function in window scope

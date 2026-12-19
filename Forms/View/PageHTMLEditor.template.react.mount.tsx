@@ -1,4 +1,4 @@
-import PageHTMLEditor from '/../../libraries/private/Numbers/Templates/Forms/View/PageHTMLEditor.template.react.tsx';
+import PageHTMLEditor from '/../../libraries/vendor/numbers/templates/Forms/View/PageHTMLEditor.template.react.tsx';
 import { NFTemplateLoadProps, NFTemplateLoadLoaded, NFTemplateMountComponent } from '/src/Numbers/NFTemplateLoader.tsx';
 
 // special function in window scope

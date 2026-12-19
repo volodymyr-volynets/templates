@@ -586,7 +586,8 @@ function Menu({ props, loaded }: any) {
             setAlertList(result.data);
             setAlertTotal(result.data.length);
         } else if (result?.http_status_code == 401 && DefaultLoginPage) {
-            window.location.href = DefaultLoginPage;
+            // todo: fix here!!!
+            //window.location.href = DefaultLoginPage;
         }
     };
 
@@ -1297,7 +1298,7 @@ function Menu({ props, loaded }: any) {
                     {!isMobile && (
                         <>
                             <div class="col col-md-2">
-                                <img src={BrandLogo} width="100%" height="100%" alt="Logo" style={{verticalAlign: 'middle'}} />
+                                <img src={BrandLogo} width="auto" height="50" alt="Logo" style={{verticalAlign: 'middle', height: '50px', width: 'auto'}} />
                             </div>
                         </>
                     )}
