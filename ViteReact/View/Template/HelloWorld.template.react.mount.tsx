@@ -1,4 +1,4 @@
-import HelloWorld from '/../../libraries/private/Numbers/Templates/ViteReact/View/Template/HelloWorld.template.react.tsx';
+import HelloWorld from '/../../libraries/vendor/numbers/templates/ViteReact/View/Template/HelloWorld.template.react.tsx';
 import { NFTemplateLoadProps, NFTemplateLoadLoaded, NFTemplateMountComponent } from '/src/Numbers/NFTemplateLoader.tsx';
 
 // special function in window scope

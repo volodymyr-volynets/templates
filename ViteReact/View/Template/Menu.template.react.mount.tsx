@@ -1,4 +1,4 @@
-import Menu from '/../../libraries/private/Numbers/Templates/ViteReact/View/Template/Menu.template.react.tsx';
+import Menu from '/../../libraries/vendor/numbers/templates/ViteReact/View/Template/Menu.template.react.tsx';
 import { NFTemplateLoadProps, NFTemplateLoadLoaded, NFTemplateMountComponent } from '/src/Numbers/NFTemplateLoader.tsx';
 
 // special function in window scope
